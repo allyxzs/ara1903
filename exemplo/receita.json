@@ -1,0 +1,47 @@
+{
+  "name": "Bolo de cenoura",
+  "base_servings": 4,
+  "target_servings": 10,
+  "ingredients": [
+    {
+      "name": "farinha de trigo",
+      "qty": 200,
+      "unit": "g"
+    },
+    {
+      "name": "acucar",
+      "qty": 1,
+      "unit": "cup"
+    },
+    {
+      "name": "cenoura",
+      "qty": 250,
+      "unit": "g"
+    },
+    {
+      "name": "ovos",
+      "qty": 2,
+      "unit": "un"
+    },
+    {
+      "name": "oleo",
+      "qty": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "fermento",
+      "qty": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "leite",
+      "qty": 0.5,
+      "unit": "l"
+    },
+    {
+      "name": "sal",
+      "qty": 1,
+      "unit": "tsp"
+    }
+  ]
+}
